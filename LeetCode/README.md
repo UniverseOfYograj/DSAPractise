@@ -4,4 +4,4 @@ Structured LeetCode problem solutions in Java, indexed by problem number, topic,
 
 | # | Problem | Topic | Difficulty | Brute Force | Optimal | Solution |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| 0005 | Longest Palindromic Substring | Dynamic Programming | Medium | `O(n^3)` (TLE 144/145) | Pending | [`Dynamic_Programming/0005-longest-palindromic-substring/`](./Dynamic_Programming/0005-longest-palindromic-substring/) |
+| 0005 | Longest Palindromic Substring | Dynamic Programming | Medium | `O(n^3)` (TLE 144/145) | `O(n^2)` (Accepted) | [`Dynamic_Programming/0005-longest-palindromic-substring/`](./Dynamic_Programming/0005-longest-palindromic-substring/) |
